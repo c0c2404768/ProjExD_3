@@ -192,6 +192,7 @@ def main():
                 pg.display.update()
                 time.sleep(1)
                 return
+            
         for b, bomb in enumerate(bombs):
             if beam is not None:
                 if beam.rct.colliderect(bomb.rct):
