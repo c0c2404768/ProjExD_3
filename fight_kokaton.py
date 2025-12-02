@@ -93,8 +93,8 @@ class Beam:
         ビーム画像Surfaceを生成する
         引数 bird：ビームを放つこうかとん（Birdインスタンス）
         """
-        self.img = pg.画像のロード(f"fig/beam.png")
-        self.rct = self.img.Rectの取得()
+        self.img = pg.transform.rotozoom(pg.image.load(f"fig/beam.png"), 0, 1.0)
+        self.rct = self.img.get_rect()
         self.rct.centery = bird.rct.centery #ビームの中心縦座標 = こうかとんの中心縦座標
         self.rct.left = bird.rct.right #ビームの左座標 = こうかとんの右座標
         self.vx, self.vy = +5, 0
